@@ -1,0 +1,27 @@
+Stock–Yogo #7943: Lean verification of the three-point dip
+
+Project lead and main contributor: RETSAM3301.
+The Lean implementation and verification were prepared with GPT-6.3 Astra Ultra assistance.
+
+Mathematical source: Christopher L. Skeels and Frank Windmeijer, “On the
+Stock–Yogo Tables,” Econometrics 6(4), 44 (2018), Table 1 and Conjecture 1.
+https://doi.org/10.3390/econometrics6040044
+
+The original numerical dip and the request for rigorous certification were
+documented in the Formal Conjectures issue discussion.
+https://github.com/google-deepmind/formal-conjectures/issues/7943
+
+The artifact imports definitions from Formal Conjectures (The Formal
+Conjectures Authors; Google and contributors), including the stack of
+PRs #7950 and #7954 proposed by bocowgill. Those PRs provide the
+noncentral chi-square and instrumental-variable definitions, not the
+dip proved by this repository.
+https://github.com/google-deepmind/formal-conjectures/pull/7950
+https://github.com/google-deepmind/formal-conjectures/pull/7954
+https://github.com/bocowgill/formal-conjectures/tree/b6a4cd14fbab1afb417777c9b97e02620a64f2ed
+
+Formal Conjectures and Mathlib are Apache License 2.0 projects. They are
+external dependencies, not vendored in this artifact. Their sources and
+notices remain with their respective projects. The accompanying LICENSE
+is the Apache License, Version 2.0, also used for this proof artifact.
+https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474

@@ -1,0 +1,226 @@
+[Public copy: local network namespace identifiers and temporary build path redacted.]
+Verification ran in a separate network namespace with no IPv4 route entries.
+Fresh build output directory: [redacted]
+FormalConjecturesForMathlib/Probability/Quantile.lean: OK
+FormalConjecturesForMathlib/Probability/Distributions/Gaussian/Quantile.lean: OK
+FormalConjecturesForMathlib/Probability/Distributions/NoncentralChiSquared.lean: OK
+FormalConjecturesForMathlib/Statistics/InstrumentalVariables/RelativeBias.lean: OK
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+=== Upstream FormalConjecturesForMathlib/Probability/Quantile.lean ===
+
+=== Upstream FormalConjecturesForMathlib/Probability/Distributions/Gaussian/Quantile.lean ===
+
+=== Upstream FormalConjecturesForMathlib/Probability/Distributions/NoncentralChiSquared.lean ===
+
+=== Upstream FormalConjecturesForMathlib/Statistics/InstrumentalVariables/RelativeBias.lean ===
+
+=== Proof StockYogoK3Verified ===
+d6d8e91083b5329a224e25184c9e4c1ede13f3c9e09997d8c89f733228c626be  StockYogoK3Verified.lean
+StockYogoK3Verified.lean:213:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ProbabilityTheory.StockYogo7943.noncentralChiSquared_three_cdf_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.centralTwo_eq_gaussianProd_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.standardGaussianPair_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.centralTwo_Iic_eq_disk_lintegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.centralTwoTailFormula_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProbabilityTheory.StockYogo7943.noncentralChiSquared_three_cdf_eq_integral_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.noncentralChiSquared_three_cdf_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.exponentialCorrection_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProbabilityTheory.StockYogo7943.k3_fixed_normalizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProbabilityTheory.StockYogo7943.k3_fixed_correction_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProbabilityTheory.StockYogo7943.k3_fixed_cdf_gt_of_normal_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.standardNormal_half_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProbabilityTheory.StockYogo7943.k3_fixed_cdf_gt_of_standardNormal_estimates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.k3_standardNormal_tail_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProbabilityTheory.StockYogo7943.k3_fixed_cdf_gt_of_short_normal_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InstrumentalVariables.StockYogo7943.two_concentration_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentalVariables.StockYogo7943.four_concentration_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentalVariables.StockYogo7943.three_concentration_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentalVariables.StockYogo7943.threshold_lt_critical_of_cdf_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InstrumentalVariables.StockYogo7943.critical_lt_threshold_of_lt_cdf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.noncentralChiSquared_Iic_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.noncentralChiSquared_cdf_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InstrumentalVariables.StockYogo7943.k3_critical_lt_threshold_of_fixed_cdf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.k3_local_normal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProbabilityTheory.StockYogo7943.k3_fixed_cdf_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentalVariables.StockYogo7943.k3_critical_lt_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== Proof StockYogoReductionOnVerifiedK3 ===
+b1e237244662e984cbeaa42c61fce0ac39079bc56e2412d51546d1fe818a23ab  StockYogoReductionOnVerifiedK3.lean
+'InstrumentalVariables.StockYogo7943.stockYogoDip_of_cdfWitnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== Proof StockYogoFinal7943 ===
+efb3cc201106a576ea047ddd973df93e52d9dece407d16c1a1b403c462e3081e  StockYogoFinal7943.lean
+'InstrumentalVariables.StockYogo7943.stockYogoDip_of_evenCdfWitnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== Proof StockYogoShape7943 ===
+2b32e1fd6c34125494c115d9d73d232798fa3e92492054bbcfed8c70a3a02003  StockYogoShape7943.lean
+'InstrumentalVariables.StockYogo7943.noWeakSinglePeakOnTriple_of_strict_dip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InstrumentalVariables.StockYogo7943.stockYogoStrictDip_of_evenCdfWitnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== Proof StockYogoUpperGamma ===
+af1ec44359e8d46d642dfe659d3f73622a1ebf4c9496ddbd3b3a83bd27653396  StockYogoUpperGamma.lean
+'ProbabilityTheory.StockYogo7943.integrableOn_exp_neg_mul_pow_Ioi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.integral_exp_neg_mul_pow_Ioi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== Proof StockYogoRadialTwo ===
+2f0293e65f79398dec0b059be2a85b2a949d764f89e890936b41acb960acbcde  StockYogoRadialTwo.lean
+'ProbabilityTheory.StockYogo7943.integral_radial_two_truncation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.integral_radial_two_indicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== Proof StockYogoTwoArithmetic ===
+2f79e9a7b1b684e4d3753597f3563e408e91f38a108a34be185a14aa82fa7852  StockYogoTwoArithmetic.lean
+'ProbabilityTheory.StockYogo7943.two_real_survival_certificate_minimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.two_real_survival_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== Proof StockYogoFourArithmetic ===
+bc1799f985212e4679859638e89585653799e4a235db25b82b3c3ee50e16b137  StockYogoFourArithmetic.lean
+'ProbabilityTheory.StockYogo7943.four_real_survival_certificate_minimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943.four_real_survival_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== Proof StockYogoEven ===
+2c743d0e6f20bf3a5b502e0e3b3a071120597cd38db361ebe6030acb64716af5  StockYogoEven.lean
+'ProbabilityTheory.StockYogo7943Even.noncentralChiSquared_add_central' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943Even.noncentralChiSquared_four_eq_pair_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943Even.centralTwo_eq_exponential_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943Even.noncentralChiSquared_four_cdf_lintegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== Proof StockYogoNC2 ===
+2b4b3015eb9850a586c52498f3cfb57f2489b4310a415fa0b14ecb72149b1965  StockYogoNC2.lean
+'ProbabilityTheory.StockYogo7943.NC2.lower_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Proof StockYogoEvenWeight ===
+364ed3fd18e4fb2e7faf5af266ea4322d01ea039619ce8474ff265bbd3672292  StockYogoEvenWeight.lean
+'ProbabilityTheory.StockYogo7943EvenWeight.centralTwo_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProbabilityTheory.StockYogo7943EvenWeight.noncentralChiSquared_four_Ioi_lintegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943EvenWeight.integral_halfWeight_mul_halfDensityTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943EvenWeight.four_Ioi_lower_of_halfRadialComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943EvenWeight.integral_weighted_finite_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943EvenWeight.four_witness_of_radial_exterior_arithmetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== Proof StockYogoEvenWitness ===
+b75dac07542cb6cfb335c94b5d3b9e6ecfb629480944a6152e91ad1b08a436c1  StockYogoEvenWitness.lean
+'ProbabilityTheory.StockYogo7943EvenWeight.four_tail_witness_of_radial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProbabilityTheory.StockYogo7943EvenWeight.four_cdf_witness_of_radial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== Proof StockYogoNC2Witness ===
+5aefb54bbe0fbf67c7ad78e24df9da25ac00ae1aebdc7cfbf0e4983ffd6fa3d3  StockYogoNC2Witness.lean
+'ProbabilityTheory.StockYogo7943.k2_fixed_cdf_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Proof StockYogoK4Fixed ===
+860805299b315de84f12bf7bb5e8550f1ea6f665d2054b921c7d8cb4d145bf81  StockYogoK4Fixed.lean
+'ProbabilityTheory.StockYogo7943.k4_fixed_tail_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProbabilityTheory.StockYogo7943.k4_fixed_cdf_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Proof StockYogoClosed7943 ===
+5aae66f3332869ab4b298ba043ef07b51e4a4e063561874b76fc72de8f3d8f7f  StockYogoClosed7943.lean
+def InstrumentalVariables.StockYogo7943.criticalTriple : Fin 3 → ℝ :=
+fun i =>
+  InstrumentalVariables.weakInstrumentCriticalValue ⟨↑i + 2, ⋯⟩ InstrumentalVariables.StockYogo7943.targetBias
+    InstrumentalVariables.StockYogo7943.targetQuantile
+InstrumentalVariables.StockYogo7943.stockYogoDip_7943 :
+  InstrumentalVariables.StockYogo7943.separator < InstrumentalVariables.StockYogo7943.criticalTriple 0 ∧
+    InstrumentalVariables.StockYogo7943.criticalTriple 1 < InstrumentalVariables.StockYogo7943.separator ∧
+      InstrumentalVariables.StockYogo7943.separator < InstrumentalVariables.StockYogo7943.criticalTriple 2
+InstrumentalVariables.StockYogo7943.stockYogoStrictDip_7943 :
+  InstrumentalVariables.StockYogo7943.criticalTriple 1 <
+    min (InstrumentalVariables.StockYogo7943.criticalTriple 0) (InstrumentalVariables.StockYogo7943.criticalTriple 2)
+InstrumentalVariables.StockYogo7943.stockYogoNotWeakSinglePeak_7943 :
+  ¬InstrumentalVariables.StockYogo7943.WeakSinglePeakOnTriple InstrumentalVariables.StockYogo7943.criticalTriple
+'InstrumentalVariables.StockYogo7943.stockYogoDip_7943' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentalVariables.StockYogo7943.stockYogoStrictDip_7943' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InstrumentalVariables.StockYogo7943.stockYogoNotWeakSinglePeak_7943' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== Proof StockYogoAudit7943 ===
+3b72816081e1fbeb6ddece02bc437fd8df83b59a905d1b773da7c606a930a981  StockYogoAudit7943.lean
+InstrumentalVariables.StockYogo7943.audited_stockYogo_dip_literal :
+  have B := ⟨1 / 5, ⋯⟩;
+  have p := ⟨19 / 20, ⋯⟩;
+  InstrumentalVariables.weakInstrumentCriticalValue ⟨3, ⋯⟩ B p <
+    min (InstrumentalVariables.weakInstrumentCriticalValue ⟨2, ⋯⟩ B p)
+      (InstrumentalVariables.weakInstrumentCriticalValue ⟨4, ⋯⟩ B p)
+'InstrumentalVariables.StockYogo7943.audited_stockYogo_dip_literal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Lean clean rebuild completed successfully.
